@@ -1,0 +1,13 @@
+EDA Findings – Task 10
+
+1. Dataset was explored using shape, info, and head.
+2. Descriptive statistics summarized numerical columns.
+3. Missing values were analyzed using percentage method.
+4. Histograms and boxplots revealed data distribution.
+5. Outliers were detected using IQR method.
+6. Outliers were flagged and removed for clean analysis.
+7. Correlation analysis identified relationships between variables.
+
+Conclusion:
+EDA helped understand data quality, structure,
+and prepare a clean dataset for modeling.
